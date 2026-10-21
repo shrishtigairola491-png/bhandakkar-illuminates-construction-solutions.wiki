@@ -32,9 +32,7 @@ These simple steps can help homeowners, builders, and renovation planners make m
  Exploring Construction and Building Solutions
 
 Finding relevant information about construction materials and home improvement products can be a useful starting point for any project. Online resources allow people to explore available options and understand what they may need before contacting a supplier or professional.
-To learn more about the products and solutions offered by Bhandakkar Illuminates, visit the official website:
-
-Website: https://bhandakkarilluminates.com/
+To learn more about the products and solutions offered by Bhandakkar Illuminates, visit the official website: https://bhandakkarilluminates.com/
 
 Conclusion
 
